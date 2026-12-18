@@ -3,7 +3,7 @@
 # Hola, soy Alexander 👋
 
 <a href="https://github.com/cordovatorres8">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=36BCF7&center=true&vCenter=true&width=620&lines=Data+Scientist+%C2%B7+Riesgo+de+Cr%C3%A9dito;Modelos+PD+%C2%B7+LGD+%C2%B7+CCF+bajo+IFRS+9;IA+generativa+aplicada+a+finanzas;Un+mini+proyecto+nuevo+cada+d%C3%ADa+%F0%9F%9A%80" alt="Data Scientist · Riesgo de Crédito" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=36BCF7&center=true&vCenter=true&width=620&lines=Data+Scientist+%C2%B7+Riesgo+de+Cr%C3%A9dito;Modelos+PD+%C2%B7+LGD+%C2%B7+CCF+bajo+IFRS+9;IA+generativa+aplicada+a+finanzas;Credit+Risk+%26+AI+Lab+%F0%9F%A7%AA" alt="Data Scientist · Riesgo de Crédito" />
 </a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cordovatorres/)
@@ -22,7 +22,7 @@ Data Scientist y Bachiller en Ingeniería Estadística con **+3 años** convirti
 - 🤖 **Explorando:** agentes con LangChain y LangGraph, RAG y GenAI aplicada a finanzas.
 - ⚡ **Escalando:** procesamiento de datos con PySpark y Databricks.
 - 🛠️ **Construyendo:** apps y automatizaciones con JavaScript, Apps Script y APIs.
-- 🚀 **Reto diario:** publico mini proyectos educativos sobre riesgo de crédito, IA y automatización.
+- 🧪 **Credit Risk & AI Lab:** casos prácticos de riesgo de crédito, IA y automatización que puedes replicar paso a paso.
 
 > 📊 Data Scientist ➔ 🔧 ML Engineer | ML · IA · Cloud
 
@@ -90,9 +90,9 @@ Data Scientist y Bachiller en Ingeniería Estadística con **+3 años** convirti
 
 ---
 
-## 🚀 Mini proyecto diario
+## 🧪 Credit Risk & AI Lab
 
-Cada día publico un proyecto corto y explicado paso a paso, rotando entre **riesgo de crédito**, **IA** y **automatización**. Esta lista se actualiza sola con mis repos públicos que llevan el tema `mini-proyecto-diario`.
+Casos prácticos sobre **riesgo de crédito**, **IA** y **automatización**, cada uno explicado para que puedas replicarlo paso a paso.
 
 <!-- MINI-PROYECTOS:START -->
 | Fecha | Proyecto | De qué trata |
