@@ -73,6 +73,17 @@ Data Scientist y Bachiller en Ingeniería Estadística con **+3 años** convirti
 
 ---
 
+## 🔌 AI Integrations & MCP
+
+- 🔗 **VS Code ↔ MCP de Power BI:** consultar y automatizar modelos y reportes de Power BI desde el editor.
+- ☁️ **Claude ↔ AWS:** conexión por túnel para trabajar con datos y servicios en la nube.
+- 🧠 **Embeddings y RAG:** búsqueda semántica sobre documentos para respuestas con contexto.
+- 🤖 **Agentes:** flujos con LangChain y LangGraph, con trazas en LangSmith.
+- ⚙️ **Automatización:** APIs, Apps Script y bots que conectan datos, LLMs y alertas.
+- ✍️ **Prompt engineering:** prompts estructurados y salidas en JSON para integrar LLMs en procesos.
+
+---
+
 ## 🏆 Proyectos destacados
 
 <div align="center">
