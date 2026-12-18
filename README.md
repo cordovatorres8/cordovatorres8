@@ -1,20 +1,122 @@
-# 💫 About Me:
-Data Scientist y Bachiller en Ingeniería Estadística con +3 años de experiencia construyendo soluciones analíticas escalables. Cuento con una sólida trayectoria en automatización de pipelines, Business Intelligence y Gestión de Riesgos Crediticios. Actualmente lidero la calibración de modelos y estoy implementando activamente metodologías IFRS 9 y arquitecturas de datos en AWS. Me especializo en el ciclo de vida de modelos (PD, LGD, CCF), programación en Python/SQL y aplicación de GenAI para optimizar provisiones y productivizar soluciones de riesgo financiero.
+<div align="center">
 
-📊 Data Scientist ➔ 🔧 ML Engineer | ML & AI & CLOUD<br>
+# Hola, soy Alexander 👋
 
+<a href="https://github.com/cordovatorres8">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=36BCF7&center=true&vCenter=true&width=620&lines=Data+Scientist+%C2%B7+Riesgo+de+Cr%C3%A9dito;Modelos+PD+%C2%B7+LGD+%C2%B7+CCF+bajo+IFRS+9;IA+generativa+aplicada+a+finanzas;Un+mini+proyecto+nuevo+cada+d%C3%ADa+%F0%9F%9A%80" alt="Data Scientist · Riesgo de Crédito" />
+</a>
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:cordova.torres8@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cordovatorres/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cordova.torres8@gmail.com)
+![Lima, Perú](https://img.shields.io/badge/Lima,_Per%C3%BA-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Julia](https://img.shields.io/badge/-Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=cordovatorres8&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=cordovatorres8&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=cordovatorres8&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+</div>
 
 ---
+
+## 💫 Sobre mí
+
+Data Scientist y Bachiller en Ingeniería Estadística con **+3 años** convirtiendo datos en decisiones de riesgo. Trabajo en el ciclo de vida completo de modelos de **riesgo de crédito (PD, LGD, CCF)** bajo **IFRS 9**: construcción, calibración y backtesting, con Python, SQL y pipelines en la nube. Me interesa llevar la **IA generativa** a problemas financieros reales y automatizar todo lo que se repite.
+
+- 🏦 **Mi foco:** modelos de riesgo de crédito, provisiones y su monitoreo.
+- 🤖 **Explorando:** agentes con LangChain y LangGraph, RAG y GenAI aplicada a finanzas.
+- ⚡ **Escalando:** procesamiento de datos con PySpark y Databricks.
+- 🛠️ **Construyendo:** apps y automatizaciones con JavaScript, Apps Script y APIs.
+- 🚀 **Reto diario:** publico mini proyectos educativos sobre riesgo de crédito, IA y automatización.
+
+> 📊 Data Scientist ➔ 🔧 ML Engineer | ML · IA · Cloud
+
+---
+
+## 🧰 Tech Stack
+
+**Lenguajes**
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![Julia](https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Datos y Big Data**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Machine Learning**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+
+**IA generativa y agentes**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge)
+
+**Cloud y BI**
+
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0072C6?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black)
+
+---
+
+## 🏆 Proyectos destacados
+
+<div align="center">
+
+<a href="https://github.com/cordovatorres8/IFRS9-Credit-Risk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cordovatorres8&repo=IFRS9-Credit-Risk&theme=dark&show_owner=false" alt="IFRS9-Credit-Risk" /></a>
+<a href="https://github.com/cordovatorres8/finanzas-con-ia"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cordovatorres8&repo=finanzas-con-ia&theme=dark&show_owner=false" alt="finanzas-con-ia" /></a>
+<a href="https://github.com/cordovatorres8/scorecard-pd-credito"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cordovatorres8&repo=scorecard-pd-credito&theme=dark&show_owner=false" alt="scorecard-pd-credito" /></a>
+
+</div>
+
+| Proyecto | Qué hace |
+|---|---|
+| [**IFRS9-Credit-Risk**](https://github.com/cordovatorres8/IFRS9-Credit-Risk) | Marco de pérdida esperada (ECL = PD × LGD × EAD) con modelos de PD, LGD y CCF. |
+| [**finanzas-con-ia**](https://github.com/cordovatorres8/finanzas-con-ia) | Registra gastos con un audio de Telegram: Gemini los clasifica y el dashboard se actualiza solo. |
+| [**scorecard-pd-credito**](https://github.com/cordovatorres8/scorecard-pd-credito) | Scorecard de crédito desde cero: binning, WoE/IV, regresión logística, AUC, Gini y KS. |
+
+---
+
+## 🚀 Mini proyecto diario
+
+Cada día publico un proyecto corto y explicado paso a paso, rotando entre **riesgo de crédito**, **IA** y **automatización**. Esta lista se actualiza sola con mis repos públicos que llevan el tema `mini-proyecto-diario`.
+
+<!-- MINI-PROYECTOS:START -->
+| Fecha | Proyecto | De qué trata |
+|---|---|---|
+| 2026-12-18 | [scorecard-pd-credito](https://github.com/cordovatorres8/scorecard-pd-credito) | Scorecard de crédito y modelo de PD desde cero |
+<!-- MINI-PROYECTOS:END -->
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=cordovatorres8&theme=dark&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cordovatorres8&theme=dark&layout=compact&langs_count=8&hide=jupyter%20notebook" alt="Lenguajes más usados" />
+
+<img src="https://streak-stats.demolab.com/?user=cordovatorres8&theme=dark" alt="Racha de contribuciones" />
+
+</div>
+
+---
+
+<div align="center">
+
 [![](https://visitcount.itsvg.in/api?id=cordovatorres8&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>

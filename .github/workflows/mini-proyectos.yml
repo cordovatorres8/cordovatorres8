@@ -1,0 +1,33 @@
+name: Actualizar mini proyectos
+
+on:
+  schedule:
+    - cron: "0 23 * * *"   # 6:00 p. m. hora de Lima
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Actualizar tabla del README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/actualizar_mini_proyectos.py
+      - name: Guardar cambios
+        run: |
+          if git diff --quiet README.md; then
+            echo "Sin cambios"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Actualiza lista de mini proyectos diarios"
+          git push
