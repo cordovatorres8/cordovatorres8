@@ -88,9 +88,9 @@ Data Scientist y Bachiller en Ingeniería Estadística con **+3 años** convirti
 
 <div align="center">
 
-<a href="https://github.com/cordovatorres8/IFRS9-Credit-Risk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cordovatorres8&repo=IFRS9-Credit-Risk&theme=dark&show_owner=false" alt="IFRS9-Credit-Risk" /></a>
-<a href="https://github.com/cordovatorres8/finanzas-con-ia"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cordovatorres8&repo=finanzas-con-ia&theme=dark&show_owner=false" alt="finanzas-con-ia" /></a>
-<a href="https://github.com/cordovatorres8/scorecard-pd-credito"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cordovatorres8&repo=scorecard-pd-credito&theme=dark&show_owner=false" alt="scorecard-pd-credito" /></a>
+<a href="https://github.com/cordovatorres8/IFRS9-Credit-Risk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cordovatorres8&repo=IFRS9-Credit-Risk&theme=dark&show_owner=false&cache_seconds=1800&v=2" alt="IFRS9-Credit-Risk" /></a>
+<a href="https://github.com/cordovatorres8/finanzas-con-ia"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cordovatorres8&repo=finanzas-con-ia&theme=dark&show_owner=false&cache_seconds=1800&v=2" alt="finanzas-con-ia" /></a>
+<a href="https://github.com/cordovatorres8/scorecard-pd-credito"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cordovatorres8&repo=scorecard-pd-credito&theme=dark&show_owner=false&cache_seconds=1800&v=2" alt="scorecard-pd-credito" /></a>
 
 </div>
 
