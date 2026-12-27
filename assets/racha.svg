@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="160" viewBox="0 0 550 160" role="img">
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+  .titulo { font-size: 18px; font-weight: 600; fill: #58a6ff; }
+  .texto { font-size: 14px; fill: #c9d1d9; }
+  .tenue { font-size: 12px; fill: #8b949e; }
+  .valor { font-size: 14px; font-weight: 700; fill: #c9d1d9; }
+</style>
+<rect x="0.5" y="0.5" width="549" height="159" rx="6" fill="#0d1117" stroke="#30363d"/>
+
+<text x="95" y="70" text-anchor="middle" style="font-size:28px;font-weight:700;fill:#c9d1d9">40</text>
+<text x="95" y="100" text-anchor="middle" class="texto">Contribuciones totales</text>
+<text x="95" y="122" text-anchor="middle" class="tenue">Desde 15 oct 2025</text>
+<text x="275" y="70" text-anchor="middle" style="font-size:28px;font-weight:700;fill:#f78166">7</text>
+<text x="275" y="100" text-anchor="middle" class="texto">Racha actual</text>
+<text x="275" y="122" text-anchor="middle" class="tenue">21 dic 2026 – 27 dic 2026</text>
+<text x="455" y="70" text-anchor="middle" style="font-size:28px;font-weight:700;fill:#c9d1d9">7</text>
+<text x="455" y="100" text-anchor="middle" class="texto">Racha más larga</text>
+<text x="455" y="122" text-anchor="middle" class="tenue">21 dic 2026 – 27 dic 2026</text>
+<line x1="185" y1="35" x2="185" y2="130" stroke="#30363d"/>
+<line x1="365" y1="35" x2="365" y2="130" stroke="#30363d"/>
+</svg>
