@@ -3,7 +3,7 @@
 # Hola, soy Alexander 👋
 
 <a href="https://github.com/cordovatorres8">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=36BCF7&center=true&vCenter=true&width=620&lines=Data+Scientist+%C2%B7+Riesgo+de+Cr%C3%A9dito;Modelos+PD+%C2%B7+LGD+%C2%B7+CCF+bajo+IFRS+9;IA+generativa+aplicada+a+finanzas;Credit+Risk+%26+AI+Lab+%F0%9F%A7%AA" alt="Data Scientist · Riesgo de Crédito" />
+  <img src="./assets/encabezado.svg" alt="Data Scientist · Riesgo de Crédito" />
 </a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cordovatorres/)
@@ -88,9 +88,11 @@ Data Scientist y Bachiller en Ingeniería Estadística con **+3 años** convirti
 
 <div align="center">
 
-<a href="https://github.com/cordovatorres8/IFRS9-Credit-Risk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cordovatorres8&repo=IFRS9-Credit-Risk&theme=dark&show_owner=false&cache_seconds=1800&v=2" alt="IFRS9-Credit-Risk" /></a>
-<a href="https://github.com/cordovatorres8/finanzas-con-ia"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cordovatorres8&repo=finanzas-con-ia&theme=dark&show_owner=false&cache_seconds=1800&v=2" alt="finanzas-con-ia" /></a>
-<a href="https://github.com/cordovatorres8/scorecard-pd-credito"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cordovatorres8&repo=scorecard-pd-credito&theme=dark&show_owner=false&cache_seconds=1800&v=2" alt="scorecard-pd-credito" /></a>
+<!-- DESTACADOS:START -->
+<a href="https://github.com/cordovatorres8/IFRS9-Credit-Risk"><img src="./assets/pin-IFRS9-Credit-Risk.svg" alt="IFRS9-Credit-Risk" /></a>
+<a href="https://github.com/cordovatorres8/finanzas-con-ia"><img src="./assets/pin-finanzas-con-ia.svg" alt="finanzas-con-ia" /></a>
+<a href="https://github.com/cordovatorres8/scorecard-pd-credito"><img src="./assets/pin-scorecard-pd-credito.svg" alt="scorecard-pd-credito" /></a>
+<!-- DESTACADOS:END -->
 
 </div>
 
@@ -106,11 +108,11 @@ Data Scientist y Bachiller en Ingeniería Estadística con **+3 años** convirti
 
 Casos prácticos sobre **riesgo de crédito**, **IA** y **automatización**, cada uno explicado para que puedas replicarlo paso a paso.
 
-<!-- MINI-PROYECTOS:START -->
+<!-- LAB:START -->
 | Fecha | Proyecto | De qué trata |
 |---|---|---|
 | 2026-12-18 | [scorecard-pd-credito](https://github.com/cordovatorres8/scorecard-pd-credito) | Scorecard de crédito y modelo de PD desde cero |
-<!-- MINI-PROYECTOS:END -->
+<!-- LAB:END -->
 
 ---
 
@@ -118,10 +120,10 @@ Casos prácticos sobre **riesgo de crédito**, **IA** y **automatización**, cad
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=cordovatorres8&theme=dark&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cordovatorres8&theme=dark&layout=compact&langs_count=8&hide=jupyter%20notebook" alt="Lenguajes más usados" />
+<img src="./assets/stats.svg" alt="Estadísticas de GitHub" />
+<img src="./assets/lenguajes.svg" alt="Lenguajes más usados" />
 
-<img src="https://streak-stats.demolab.com/?user=cordovatorres8&theme=dark" alt="Racha de contribuciones" />
+<img src="./assets/racha.svg" alt="Racha de contribuciones" />
 
 </div>
 
