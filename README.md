@@ -129,10 +129,3 @@ Casos prácticos sobre **riesgo de crédito**, **IA** y **automatización**, cad
 
 </div>
 
----
-
-<div align="center">
-
-[![](https://visitcount.itsvg.in/api?id=cordovatorres8&icon=0&color=0)](https://visitcount.itsvg.in)
-
-</div>
