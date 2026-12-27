@@ -111,7 +111,9 @@ Casos prácticos sobre **riesgo de crédito**, **IA** y **automatización**, cad
 <!-- LAB:START -->
 | Fecha | Proyecto | Tema | De qué trata |
 |---|---|---|---|
-| 2026-12-23 | [credit-risk-agent](https://github.com/cordovatorres8/credit-risk-agent) | Riesgo de crédito | Agente con LangGraph que responde preguntas sobre un reporte de riesgo de crédito y explica conceptos de IFRS 9. Corre sin clave de API. |
+| 2026-12-23 | [credit-risk-agent](https://github.com/cordovatorres8/credit-risk-agent) | IA | Agente con LangGraph que responde preguntas sobre un reporte de riesgo de crédito y explica conceptos de IFRS 9. Corre sin clave de API. |
+| 2026-12-22 | [rating-transition-matrix](https://github.com/cordovatorres8/rating-transition-matrix) | Riesgo de crédito | Matriz de transición de ratings con el método de cohortes y PD acumulada a varios años (enfoque IFRS 9) en Python, con datos sintéticos. |
+| 2026-12-21 | [sap-hana-auto-report](https://github.com/cordovatorres8/sap-hana-auto-report) | Automatización | Reporte automático de ventas desde SAP HANA con Python (con base demo para practicar) |
 <!-- LAB:END -->
 
 ---
