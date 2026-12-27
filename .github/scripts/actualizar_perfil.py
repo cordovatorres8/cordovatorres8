@@ -22,12 +22,16 @@ import urllib.request
 
 USUARIO = "cordovatorres8"
 DESTACADOS = ["IFRS9-Credit-Risk", "finanzas-con-ia", "scorecard-pd-credito"]
-# topic del repo -> nombre del tema en la tabla del Lab
+# topic del repo -> nombre del tema en la tabla del Lab (se revisan en este orden)
 TEMAS = {
-    "riesgo-credito": "Riesgo de crédito",
     "ia": "IA",
+    "inteligencia-artificial": "IA",
     "automatizacion": "Automatización",
-    "mini-proyecto-diario": "Lab",
+    "automation": "Automatización",
+    "riesgo-credito": "Riesgo de crédito",
+    "riesgo-crediticio": "Riesgo de crédito",
+    "credit-risk": "Riesgo de crédito",
+    "mini-proyecto-diario": "Riesgo de crédito",
 }
 MAXIMO_LAB = 15
 OCULTAR_LENGUAJES = {"Jupyter Notebook"}
