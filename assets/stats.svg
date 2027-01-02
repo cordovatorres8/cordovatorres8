@@ -10,13 +10,13 @@
 <text x="25" y="35" class="titulo">Estadísticas de GitHub</text>
 <circle cx="31" cy="65" r="4" fill="#f78166"/>
 <text x="45" y="70" class="texto">Contribuciones en el último año:</text>
-<text x="330" y="70" class="valor" text-anchor="end">52</text>
+<text x="330" y="70" class="valor" text-anchor="end">54</text>
 <circle cx="31" cy="90" r="4" fill="#f78166"/>
 <text x="45" y="95" class="texto">Commits en el último año:</text>
-<text x="330" y="95" class="valor" text-anchor="end">36</text>
+<text x="330" y="95" class="valor" text-anchor="end">37</text>
 <circle cx="31" cy="115" r="4" fill="#f78166"/>
 <text x="45" y="120" class="texto">Repositorios públicos:</text>
-<text x="330" y="120" class="valor" text-anchor="end">16</text>
+<text x="330" y="120" class="valor" text-anchor="end">17</text>
 <circle cx="31" cy="140" r="4" fill="#f78166"/>
 <text x="45" y="145" class="texto">Estrellas recibidas:</text>
 <text x="330" y="145" class="valor" text-anchor="end">16</text>
